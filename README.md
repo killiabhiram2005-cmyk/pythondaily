@@ -8,3 +8,16 @@
 ### 3.Reversing a string using Extended Slicing technique
 
 ### 4.Counting Vowels in a given Word
+
+### 5.Counting CONSONANTS in a given word
+
+### 6.Counting the number of occurances of a character in a string
+
+### 7.Writing FIBONACCI Series
+
+### 8.Finding the Maximum Number in a list
+
+### 9.Finding the Minimum Number in a list
+
+### 10.Finding the Middle Element in a List
+

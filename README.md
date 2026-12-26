@@ -21,3 +21,21 @@
 
 ### 10.Finding the Middle Element in a List
 
+
+
+# Day2
+
+### 11.Converting a list into string
+
+### 12.Adding two list Elements together
+
+### 13.Comparing two strings for ANAGRAMS
+
+### 14.checking for PALINDRIME using Extended Slicing Techniques
+
+### 15.Counting the white spaces in a string
+
+### 16.Counting Digits,Letters, and Spaces in a String 
+
+
+

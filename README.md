@@ -37,5 +37,11 @@
 
 ### 16.Counting Digits,Letters, and Spaces in a String 
 
+### 17.Counting special characters in a string
 
+### 18.Removing all whitespaces in a string
+
+### 19.Building a Pyramid in Python
+
+### 20.Randomizing the items of a List in python
 
